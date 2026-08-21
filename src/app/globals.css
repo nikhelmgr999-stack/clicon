@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.top-icon {
+  background: #1691e3;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid white;
+}
+
+.icons {
+  display: flex;
+
+}
+
+
+/* Nav Bar */
+
+.nav {
+  background-color: #1691e3;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav div h3 {
+  color: white;
+  font-size: 32px;
+  margin-left: 20px;
+}
+
+
+.search {
+  width: 550px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  border-color: whitesmoke;
+}
+
+
+.icon {
+  margin-right: 15px;
+}
+
+.icon img {
+  margin-right: 15px;
+}
+
+/* Hero Section */
+
+.btn {
+  background-color: orange !important;
+  color: white !important;
+  font-weight: 600 !important;
+
+}
+
+
+.hero {
+  position: relative;
+}
+
+.child {
+  position: absolute;
+  top: 100px;
+}
+
+.pixel {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  background-color: white;
+}
+
+/* DEALS SECTION OF BODY */
+
+.text {
+  font-size: 14px;
+  color: rgb(147, 136, 136);
+}
+
+.icon-btn {
+  background-color: #ffe0d7 !important;
+}
+
+.cart-btn {
+  height: 48px;
+  font-size: 16px !important;
+}
+
+.drone {
+  font-size: 12px;
+}
+
+
+/* PRODUCT SECTION */
+
+.image {
+  background-color: #F3DE6D;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 312px;
+}
+
+.computer {
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(145, 126, 126);
+}
+
+.electro {
+  color: rgb(135, 118, 118);
+}
+
+.section {
+  display: flex;
+
+}
+
+.min-section {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+
+.list ul li {
+  list-style-type: none;
+  font-size: 14px;
+}
+
+.box1 {
+  height: 320px;
+  width: 188px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dabba {
+  margin-top: 20px;
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 24px;
+}
+
+.dabba .box1 p {
+  font-size: 14px;
+}
+
+.rating {
+  margin-top: 24px;
+}
+
+/* Footer Section */
+
+.footer {
+  background-color: #191C1F;
+  color: rgb(236, 224, 224);
+  padding: 60px;
+}
+
+.list-unstyled {
+  color: rgb(180, 164, 164);
+}
+
+.footer div p,
+span,
+p,
+p {
+  color: rgb(144, 121, 121);
+}
+
+
+/* Shop Pages Section */
+
+.dabba-shop {
+  margin-top: 20px;
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 24px;
+}
+
+.dabba-shop .box1 p {
+  font-size: 14px;
+}
+
+.dabba-shop .box1 {
+  height: 320px;
+  width: 190px;
+  border-radius: 8px;
+}
+
+.form-check-input:checked {
+  border-color: orange;
+  background-color: orange;
+}
+
+.min-search{
+  width: 100px;
+}
+
+/* Sign in section */
+
+
+
+.signin {
+  display: flex;
+  margin-top: 60px;
+  justify-content: center;
+
+}
+
+.signin div form button{
+  padding: 0;
+  width: 250px;
+  padding: 10px;
+  padding-top: 5px;
+   padding-bottom: 5px;
+  margin-top: 10px;
+  margin-left: 50px;
+  margin-bottom: 20px;
+}
+
+/* 
+
+About Section */
+.btn-primary{
+  background-color: rgb(135, 135, 225) !important;
+}
